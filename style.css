@@ -1,0 +1,258 @@
+
+/* General Styling */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Header and Navigation */
+
+header {
+    background-color: #6a1b9a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    padding: 5px 10px;
+}
+
+nav a:hover, nav a.active {
+    background-color: #f3e5f5;
+    color: #6a1b9a;
+    border-radius: 5px;
+}
+
+/* Home Page */
+
+.hero {
+    background-color: #f3e5f5;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero h1 {
+    color: #6a1b9a;
+}
+
+.hero h3 {
+    color: #555555;
+}
+
+/* Profile Photograph */
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #6a1b9a;
+}
+
+/* Common Section Styling */
+
+.container {
+    background-color: white;
+    width: 85%;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+/* Headings */
+
+.container h2 {
+    color: #6a1b9a;
+    border-bottom: 2px solid #6a1b9a;
+    padding-bottom: 5px;
+}
+
+.container h3 {
+    color: #555555;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    background-color: #6a1b9a;
+    color: white;
+    padding: 10px 20px;
+    margin: 10px 5px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #4a148c;
+}
+
+/* Academic Highlights */
+
+.highlights {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #f3e5f5;
+    text-align: center;
+    padding: 15px;
+    margin: 10px;
+    width: 200px;
+    border-radius: 5px;
+}
+
+.card h2 {
+    border: none;
+    margin: 0;
+}
+
+/* Social Media Links */
+
+.social-links {
+    text-align: center;
+}
+
+.social-links a {
+    color: #6a1b9a;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 10px;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
+
+/* Resume and Bio-data Heading */
+
+.resume-heading {
+    text-align: center;
+}
+
+.resume-heading h1 {
+    color: #6a1b9a;
+}
+
+.resume-heading h2 {
+    border: none;
+}
+
+/* Table Styling */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #6a1b9a;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f3e5f5;
+}
+
+/* List Styling */
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+/* Horizontal Line */
+
+hr {
+    border: none;
+    border-top: 1px solid #cccccc;
+    margin: 20px 0;
+}
+
+/* Footer */
+
+footer {
+    background-color: #6a1b9a;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+/* Responsive Design for Mobile */
+
+@media screen and (max-width: 600px) {
+
+    .container {
+        width: 95%;
+        padding: 15px;
+        overflow-x: auto;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .highlights {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    table {
+        font-size: 13px;
+    }
+}
+
+/* Print Resume Styling */
+
+@media print {
+
+    header, footer, .btn {
+        display: none;
+    }
+
+    body {
+        background-color: white;
+    }
+
+    .container {
+        width: 100%;
+        border: none;
+        margin: 10px 0;
+    }
+}
